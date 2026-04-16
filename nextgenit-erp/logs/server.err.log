@@ -1,0 +1,49 @@
+[server_error] 2026-04-10T15:30:12.608Z Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\flower\udupiflowers\node_modules\express\lib\application.js:635:24)
+    at start (C:\flower\udupiflowers\server.js:38:22)
+[server_error] 2026-04-10T15:32:40.457Z Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\flower\udupiflowers\node_modules\express\lib\application.js:635:24)
+    at start (C:\flower\udupiflowers\server.js:38:22)
+[server_error] 2026-04-10T15:33:07.846Z Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\flower\udupiflowers\node_modules\express\lib\application.js:635:24)
+    at start (C:\flower\udupiflowers\server.js:38:22)
+[unhandledRejection] 2026-04-10T15:36:53.775Z Error: EPERM: operation not permitted, rename 'C:\flower\udupiflowers\data\order_items.db~' -> 'C:\flower\udupiflowers\data\order_items.db'
+[server_error] 2026-04-10T15:36:53.810Z Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\flower\udupiflowers\node_modules\express\lib\application.js:635:24)
+    at start (C:\flower\udupiflowers\server.js:38:22)
+[server_error] 2026-04-10T15:37:29.742Z Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\flower\udupiflowers\node_modules\express\lib\application.js:635:24)
+    at start (C:\flower\udupiflowers\server.js:38:22)
+[server_error] 2026-04-10T15:40:29.219Z Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\flower\udupiflowers\node_modules\express\lib\application.js:635:24)
+    at start (C:\flower\udupiflowers\server.js:38:22)
+[server_error] 2026-04-10T15:40:41.685Z Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\flower\udupiflowers\node_modules\express\lib\application.js:635:24)
+    at start (C:\flower\udupiflowers\server.js:38:22)
+[server_error] 2026-04-10T16:16:47.742Z Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (C:\flower\nextgenit-erp\node_modules\express\lib\application.js:635:24)
+    at start (C:\flower\nextgenit-erp\server.js:38:22)

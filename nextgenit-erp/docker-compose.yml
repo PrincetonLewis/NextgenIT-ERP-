@@ -1,0 +1,21 @@
+version: '3.8'
+services:
+  server:
+    build: .
+    ports:
+      - '3000:3000'
+    volumes:
+      - ./:/app
+    environment:
+      - NODE_ENV=development
+      - ADMIN_TOKEN=admintoken123
+    command: node server.js
+  client:
+    build: ./client
+    ports:
+      - '5173:5173'
+    volumes:
+      - ./client:/app
+    environment:
+      - NODE_ENV=development
+***

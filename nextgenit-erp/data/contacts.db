@@ -1,0 +1,2 @@
+{"name":"John Doe","email":"john@abc.com","phone":"1234567890","company_id":"1","created_at":{"$$date":1775837807726},"_id":"U2opbBCijYDuC9JS"}
+{"name":"Jane Smith","email":"jane@xyz.com","phone":"0987654321","company_id":"2","created_at":{"$$date":1775837807726},"_id":"qBwNYlcyHKHJzDqH"}

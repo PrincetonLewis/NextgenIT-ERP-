@@ -1,0 +1,5 @@
+{"name":"Lost","order":5,"created_at":{"$$date":1775837807714},"_id":"837uK2OsUDS3GrOl"}
+{"name":"Proposal","order":3,"created_at":{"$$date":1775837807714},"_id":"En6dI8frU02JA1JQ"}
+{"name":"Lead","order":1,"created_at":{"$$date":1775837807714},"_id":"Fr9Ic2VIhxup1CWN"}
+{"name":"Won","order":4,"created_at":{"$$date":1775837807714},"_id":"oaEsoZuXu11hvDCm"}
+{"name":"Qualified","order":2,"created_at":{"$$date":1775837807714},"_id":"pxwoHJjogSFHfpO0"}
